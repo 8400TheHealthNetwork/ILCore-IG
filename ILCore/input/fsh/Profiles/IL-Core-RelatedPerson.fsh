@@ -17,7 +17,7 @@ Description: "Israel Core proposed constraints and extensions on the RelatedPers
 * identifier only ILCoreIdentifier
 
 
-* identifier ^min = 1
+* identifier ^min = 0
 * identifier.system 1..1 MS
 * identifier.value 1..1 MS
 * identifier.value ^short = "The value that is unique within the system."

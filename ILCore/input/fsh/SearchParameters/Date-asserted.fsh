@@ -21,3 +21,6 @@ Description: "Search MedicationStatements by the date they were asserted."
 * contact.telecom.value = "tal.primak@moh.gov.il"
 * description = "Returns AllergyIntolerance.reaction instances where the ILCore Reaction Duration extension has a specified Duration value."
 * jurisdiction = urn:iso:std:iso:3166#IL
+* comparator[+] = #eq
+* comparator[+] = #le
+* comparator[+] = #ge

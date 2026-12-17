@@ -17,7 +17,7 @@ Description: "Israel Core proposed constraints and extensions on the RelatedPers
 * identifier only ILCoreIdentifier
 
 
-* identifier ^min = 1
+* identifier ^min = 0
 * identifier.system 1..1 MS
 * identifier.value 1..1 MS
 * identifier.value ^short = "The value that is unique within the system."
@@ -101,7 +101,7 @@ Description: "Israel Core proposed constraints and extensions on the RelatedPers
 * patient only Reference(ILCorePatient)
 * relationship MS
 * relationship 0..*
-* relationship from $vs-patient-relationship-type
+* relationship from $vs-patient-relationship-type (extensible)
 * name MS
 * insert HumanNameLanguage  // RuleSet that handles language extension and slices. -> see RuleSets/HumanNameLanguage // Kippi B. May-11 2023
 * telecom MS
